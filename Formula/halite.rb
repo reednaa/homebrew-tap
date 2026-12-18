@@ -1,9 +1,9 @@
 class Halite < Formula
   desc "High-performance CREATE2 salt mining for Apple Silicon"
   homepage "https://github.com/reednaa/halite"
-  url "https://github.com/reednaa/halite/releases/download/v0.1.0/halite-0.1.0-aarch64-apple-darwin.tar.gz"
-  version "0.1.0"
-  sha256 "d688bc37ac58ea1b9d21b94d171d3c8fd8ad7e523fe070d1d35b4acd408915a1"
+  url "https://github.com/reednaa/halite/releases/download/v0.1.1/halite-0.1.1-aarch64-apple-darwin.tar.gz"
+  version "0.1.1"
+  sha256 "897fe4b0d6b335af9bb5e78ccf94009787c47a33016c4349c24e8221f4e6fd41"
   license "MIT"
 
   depends_on arch: :arm64
